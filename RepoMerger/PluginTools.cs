@@ -6,6 +6,7 @@ internal static class PluginTools
     public static bool HasField(JsonObject Plugin, string Name) => !string.IsNullOrWhiteSpace(GetString(Plugin, Name));
     private static bool HasDownload(JsonObject Plugin) => HasField(Plugin, "DownloadLinkInstall") || HasField(Plugin, "DownloadLinkUpdate");
     private static List<JsonObject> ToObjects(JsonArray Array) => Array.OfType<JsonObject>().Select(o => (JsonObject)o.DeepClone()).ToList();
+    private static HashSet<string> AuthorNames(JsonObject Plugin) => (GetString(Plugin, "Author") ?? "Unknown").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).ToHashSet(StringComparer.OrdinalIgnoreCase);
     private static int[] ParseParts(string Version) => Version.Split('.').Select(LeadingInt).ToArray();
 
     public static List<JsonObject>? Extract(JsonNode Data)
@@ -63,8 +64,12 @@ internal static class PluginTools
         if (firstHas != secondHas) return secondHas ? 1 : -1;
         string? firstVersion = GetString(First, "AssemblyVersion");
         string? secondVersion = GetString(Second, "AssemblyVersion");
-        if (!string.IsNullOrEmpty(firstVersion) && !string.IsNullOrEmpty(secondVersion)) return CompareVersions(secondVersion, firstVersion);
-        return 0;
+        if (!string.IsNullOrEmpty(firstVersion) && !string.IsNullOrEmpty(secondVersion))
+        {
+            int byVersion = CompareVersions(secondVersion, firstVersion);
+            if (byVersion != 0) return byVersion;
+        }
+        return Second.Count.CompareTo(First.Count);
     }
 
     public static List<JsonObject> Deduplicate(List<JsonObject> All)
@@ -79,8 +84,12 @@ internal static class PluginTools
                 continue;
             }
             Log.Info($"Found {versions.Count} versions of {group.Key}");
-            string[] authors = versions.Select(p => GetString(p, "Author") ?? "Unknown").Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
-            if (authors.Length > 1) Log.Warn($"{group.Key} is provided by different authors: {string.Join(", ", authors)}");
+            List<HashSet<string>> authorNames = versions.Select(AuthorNames).ToList();
+            if (authorNames.Any(a => authorNames.Any(b => !a.Overlaps(b))))
+            {
+                string[] authors = versions.Select(p => GetString(p, "Author") ?? "Unknown").Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+                Log.Warn($"{group.Key} is provided by different authors: {string.Join("; ", authors)}");
+            }
             List<JsonObject> sorted = versions.OrderBy(p => p, Comparer<JsonObject>.Create(CompareCandidates)).ToList();
             JsonArray alternates = new();
             foreach (string source in sorted.Skip(1).Select(p => GetString(p, "SourceRepo")).OfType<string>().Distinct()) alternates.Add(source);
