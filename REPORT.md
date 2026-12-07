@@ -12,7 +12,7 @@
 - **Duplicates Removed**: 91
 
 - **Errors**: 0
-- **Warnings**: 6
+- **Warnings**: 4
 
 ## Repository Status
 
@@ -178,11 +178,9 @@
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
 
-## Warnings (6)
+## Warnings (4)
 
-- Marketbuddy is provided by different authors: Chalkos, NightmareXIV, Chalkos
-- Questionable is provided by different authors: the Puni.sh Quest Squad, Liza Carvelli
-- ARControl is provided by different authors: Liza Carvelli, zbee, Liza Carvelli
-- Squadronista is provided by different authors: Liza Carvelli, vera.lyn
-- Gearsetter is provided by different authors: Liza Carvelli, vera.lyn
-- SkipCutscene is provided by different authors: KangasZ, Windmourn
+- Questionable is provided by different authors: the Puni.sh Quest Squad; Liza Carvelli
+- Squadronista is provided by different authors: Liza Carvelli; vera.lyn
+- Gearsetter is provided by different authors: Liza Carvelli; vera.lyn
+- SkipCutscene is provided by different authors: KangasZ; Windmourn
