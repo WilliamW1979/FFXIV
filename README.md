@@ -35,7 +35,7 @@ Each run does the following:
 1. Reads `RepoList.txt` and drops anything matching `Blocklist.txt`.
 2. Fetches the repositories, up to 4 at a time, with retries. A repository whose server reports it unchanged since the last run (via `ETag` or `Last-Modified`) is not downloaded again, and its cached plugins are used instead. Every repository is still fully re-fetched at least every 6 hours. Plugins missing `InternalName` or `Name` are skipped with a warning.
 3. Normalizes each plugin: a missing `Author` becomes `Unknown`, and `RepoUrl` and `SourceRepo` are filled in.
-4. Deduplicates by `InternalName`. The winner is the entry with a download link, then the higher `AssemblyVersion`, then the one with more fields. The other sources are listed in `AlternateSources`. If the copies come from different authors, a warning is logged, since that usually means two different plugins share one `InternalName`.
+4. Deduplicates by `InternalName`. The winner is the entry with a download link, then the higher `AssemblyVersion`, then the one with more fields. The other sources are listed in `AlternateSources`. If two copies have no author in common, a warning is logged, since that usually means two different plugins share one `InternalName`. Author lists are compared name by name, so `Chalkos, NightmareXIV` and `Chalkos` count as the same author.
 5. Writes `repository.json` and the report files, then commits and pushes if anything changed.
 
 ## Quarantine
