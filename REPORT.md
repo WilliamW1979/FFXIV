@@ -7,8 +7,8 @@
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 314
-- **Unique Plugins**: 223
+- **Total Plugins Fetched**: 313
+- **Unique Plugins**: 222
 - **Duplicates Removed**: 91
 
 - **Errors**: 0
@@ -154,7 +154,7 @@
 
 ✅ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
    - Status: success  
-   - Plugins: 5  
+   - Plugins: 4  
 
 ✅ **https://love.puni.sh/ment-testing.json**  
    - Status: success  
