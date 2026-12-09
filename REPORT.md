@@ -1,14 +1,14 @@
 # Plugin Repository Merge Report
 
 ## Summary
-- **Active Repositories**: 39
-- **Successful**: 39 ✅
+- **Active Repositories**: 40
+- **Successful**: 40 ✅
 - **Failing**: 0 ❌
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 314
-- **Unique Plugins**: 223
+- **Total Plugins Fetched**: 315
+- **Unique Plugins**: 224
 - **Duplicates Removed**: 91
 
 - **Errors**: 0
@@ -169,6 +169,10 @@
    - Plugins: 1  
 
 ✅ **https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json**  
+   - Status: success  
+   - Plugins: 1  
+
+✅ **https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json**  
    - Status: success  
    - Plugins: 1  
 

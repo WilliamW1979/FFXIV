@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "AetherTweaks contributors",
+    "Name": "AetherTweaks",
+    "InternalName": "AetherTweaks",
+    "AssemblyVersion": "0.20.0.0",
+    "Punchline": "A grab-bag of small UI and quality-of-life tweaks.",
+    "Description": "A collection of small, individually toggleable tweaks, plus a checklist planner and a duty/quest completion tracker. Open with /aethertweaks or /atweaks.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "ui",
+      "tweaks",
+      "qol"
+    ],
+    "RepoUrl": "https://github.com/Seruthei/AetherTweaks",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip",
+    "Changelog": "New: Lock Items in Place\n- Right-click an item in your bags and choose \"Lock in Place\". Sorting then leaves it in its square, and everything else sorts around it.\n- You can still move a locked item yourself: it stays locked in its new square. Using it up, selling it or putting it away unlocks it.\n- Locked items show a small padlock in the bottom-left corner. Locks are kept per character.\n- It's off until you turn it on, under Inventory. It works in your four bags for now.\n\nSmoother marks\n- Item marks (BiS Checker, Materia Strength, Registered Item Marks) no longer flicker when you sort or move items.",
+    "LastUpdate": 1796805748,
+    "IconUrl": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png",
+    "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json"
+  }
+]
