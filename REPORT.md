@@ -1,14 +1,14 @@
 # Plugin Repository Merge Report
 
 ## Summary
-- **Active Repositories**: 38
-- **Successful**: 38 ✅
+- **Active Repositories**: 39
+- **Successful**: 39 ✅
 - **Failing**: 0 ❌
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 313
-- **Unique Plugins**: 222
+- **Total Plugins Fetched**: 314
+- **Unique Plugins**: 223
 - **Duplicates Removed**: 91
 
 - **Errors**: 0
@@ -165,6 +165,10 @@
    - Plugins: 172  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
+   - Status: success  
+   - Plugins: 1  
+
+✅ **https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json**  
    - Status: success  
    - Plugins: 1  
 
