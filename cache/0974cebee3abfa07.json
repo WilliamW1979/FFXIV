@@ -16,11 +16,11 @@
     "RepoUrl": "https://github.com/Seruthei/AetherTweaks",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip?v=0.20.1.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip?v=0.20.1.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/download/latest.zip?v=0.20.1.0",
+    "DownloadLinkInstall": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.20.1.0/AetherTweaks.zip",
+    "DownloadLinkUpdate": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.20.1.0/AetherTweaks.zip",
+    "DownloadLinkTesting": "https://github.com/Seruthei/AetherTweaks/releases/download/v0.20.1.0/AetherTweaks.zip",
     "Changelog": "Free Company Buff Timer fix\n- Squadron manuals keep their own timer again. Their buffs look just like the FC ones (the Battle Manual has the same icon as The Heat of Battle), and the FC time was being written over them.\n- The FC time now only shows when the FC buff itself is on you.\n\nThanks for the report on our Discord!",
-    "LastUpdate": 1796817050,
+    "LastUpdate": 1796884472,
     "IconUrl": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png",
     "SourceRepo": "https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json"
   }
