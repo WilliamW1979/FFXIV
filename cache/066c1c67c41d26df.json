@@ -3,8 +3,8 @@
     "Author": "Eauldane",
     "Name": "Snowcloak Sync",
     "InternalName": "Snowcloak",
-    "AssemblyVersion": "6.0.2.0",
-    "TestingAssemblyVersion": "6.0.2.0",
+    "AssemblyVersion": "6.0.3.0",
+    "TestingAssemblyVersion": "6.0.3.0",
     "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eauldane/SnowcloakClient",
@@ -22,9 +22,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "CanUnloadAsync": true,
-    "DownloadLinkInstall": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.2.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.2.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Eauldane/SnowcloakClient/releases/download/6.0.3.0/latest.zip",
     "SourceRepo": "https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json"
   },
   {
@@ -87,8 +87,8 @@
     "Author": "Eauldane",
     "Name": "Weave",
     "InternalName": "Weave",
-    "AssemblyVersion": "0.99.3",
-    "TestingAssemblyVersion": "0.99.3",
+    "AssemblyVersion": "0.99.4",
+    "TestingAssemblyVersion": "0.99.4",
     "Description": "Mod collections, glamours designs, and appearance automation all in one mod.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eauldane/Weave",
@@ -106,9 +106,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "CanUnloadAsync": true,
-    "DownloadLinkInstall": "https://github.com/Eauldane/Weave/releases/download/0.99.3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Eauldane/Weave/releases/download/0.99.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Eauldane/Weave/releases/download/0.99.3/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Eauldane/Weave/releases/download/0.99.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Eauldane/Weave/releases/download/0.99.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Eauldane/Weave/releases/download/0.99.4/latest.zip",
     "SourceRepo": "https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json"
   }
 ]
