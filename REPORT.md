@@ -171,12 +171,12 @@
 ❌ **https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json**  
    - Status: failed  
    - Plugins: 1  
-   - Error: HTTP 404 Not Found  
+   - Error: Connection reset by peer  
 
 ❌ **https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json**  
    - Status: failed  
    - Plugins: 1  
-   - Error: HTTP 404 Not Found  
+   - Error: Connection reset by peer  
 
 🚫 **https://github.com/huntsffxiv/repo/raw/main/repo.json**  
    - Status: quarantined  
@@ -190,8 +190,8 @@
 
 ## Errors (2)
 
-- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (15.9 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
-- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (15.9 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (15.9 of 72 hours before quarantine): Connection reset by peer - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (15.9 of 72 hours before quarantine): Connection reset by peer - serving cached plugins
 
 ## Warnings (4)
 
