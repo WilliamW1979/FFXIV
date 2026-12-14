@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 40
-- **Successful**: 40 ✅
-- **Failing**: 0 ❌
+- **Successful**: 38 ✅
+- **Failing**: 2 ❌
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 228
 - **Duplicates Removed**: 93
 
-- **Errors**: 0
+- **Errors**: 2
 - **Warnings**: 4
 
 ## Repository Status
@@ -168,13 +168,15 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 404 Not Found  
 
-✅ **https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 404 Not Found  
 
 🚫 **https://github.com/huntsffxiv/repo/raw/main/repo.json**  
    - Status: quarantined  
@@ -185,6 +187,11 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (2)
+
+- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (0.0 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (0.0 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
 
 ## Warnings (4)
 
