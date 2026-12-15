@@ -190,8 +190,8 @@
 
 ## Errors (2)
 
-- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (40.5 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
-- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (40.5 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (40.6 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (40.6 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
 
 ## Warnings (9)
 
