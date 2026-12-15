@@ -7,12 +7,12 @@
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 320
-- **Unique Plugins**: 229
-- **Duplicates Removed**: 91
+- **Total Plugins Fetched**: 590
+- **Unique Plugins**: 482
+- **Duplicates Removed**: 108
 
 - **Errors**: 2
-- **Warnings**: 4
+- **Warnings**: 10
 
 ## Repository Status
 
@@ -162,7 +162,7 @@
 
 ✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
    - Status: success  
-   - Plugins: 177  
+   - Plugins: 447  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -190,12 +190,18 @@
 
 ## Errors (2)
 
-- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (33.4 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
-- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (33.4 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (33.5 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
+- https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (33.5 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
 
-## Warnings (4)
+## Warnings (10)
 
 - Questionable is provided by different authors: the Puni.sh Quest Squad; Liza Carvelli
 - Squadronista is provided by different authors: Liza Carvelli; vera.lyn
 - Gearsetter is provided by different authors: Liza Carvelli; vera.lyn
+- Influx is provided by different authors: Liza Carvelli; WigglyMuffin
+- RotationSolver is provided by different authors: The Combat Reborn Team; fenk19
+- BossModReborn is provided by different authors: The Combat Reborn Team; fenk19
 - SkipCutscene is provided by different authors: KangasZ; Windmourn
+- CustomizePlus is provided by different authors: Risa and Contributors; Risa (patches by aniachan)
+- Brio is provided by different authors: Minmoose, Asgard and Contributors; Asgard, Minmoose and Contributors
+- DozeAnywhere is provided by different authors: SoyaX; Warpholomey
