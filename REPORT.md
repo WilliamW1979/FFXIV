@@ -7,12 +7,12 @@
 - **Quarantined**: 2 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 590
-- **Unique Plugins**: 482
+- **Total Plugins Fetched**: 585
+- **Unique Plugins**: 477
 - **Duplicates Removed**: 108
 
 - **Errors**: 2
-- **Warnings**: 10
+- **Warnings**: 9
 
 ## Repository Status
 
@@ -162,7 +162,7 @@
 
 ✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
    - Status: success  
-   - Plugins: 447  
+   - Plugins: 442  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -193,7 +193,7 @@
 - https://raw.githubusercontent.com/Seruthei/AetherDuty/main/repo.json has been failing since 2026-12-14 04:32 UTC (36.8 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
 - https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/repo.json has been failing since 2026-12-14 04:32 UTC (36.8 of 72 hours before quarantine): HTTP 404 Not Found - serving cached plugins
 
-## Warnings (10)
+## Warnings (9)
 
 - Questionable is provided by different authors: the Puni.sh Quest Squad; Liza Carvelli
 - Squadronista is provided by different authors: Liza Carvelli; vera.lyn
@@ -203,5 +203,4 @@
 - BossModReborn is provided by different authors: The Combat Reborn Team; fenk19
 - SkipCutscene is provided by different authors: KangasZ; Windmourn
 - CustomizePlus is provided by different authors: Risa and Contributors; Risa (patches by aniachan)
-- Brio is provided by different authors: Minmoose, Asgard and Contributors; Asgard, Minmoose and Contributors
 - DozeAnywhere is provided by different authors: SoyaX; Warpholomey
