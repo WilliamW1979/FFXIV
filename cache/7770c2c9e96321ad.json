@@ -3,7 +3,7 @@
     "Author": "Legends of the Game",
     "Name": "Tales of Milestones",
     "InternalName": "TimeMemoriaV3",
-    "AssemblyVersion": "3.17.1.15",
+    "AssemblyVersion": "3.17.2.15",
     "Description": "Quest progression and pacing — a reflective notebook for your story journey, not a scoreboard.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/LegendsOfTheGame/TimeMemoriaV3",
@@ -30,7 +30,7 @@
     "DownloadLinkTesting": "https://github.com/LegendsOfTheGame/TimeMemoriaV3/releases/latest/download/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/assets/icon.png",
     "DownloadCount": 0,
-    "Changelog": "Tales of Milestones:\n- Faster quest recount. Every 5 seconds the plugin counts your quests again. One count now uses about 4% of the memory that it used before (187 KB in place of 5 MB), so the game must clean up memory less often. A count also takes less time.\n- Faster start after login. After you log in, the plugin waits for your quest total to stop changing. It then sets the start point for this session. While it waited, it counted all quests on every frame, about 117 times. It now counts once per second, about 5 times. The start point is the same.\n- Fix: category totals after login. A seasonal quest from an event that has not started yet stopped the count for the rest of its category. Some totals could be too low for a short time after login.\n- Fix: quests that only one choice can complete. Some quests have a choice, and only one of the quests can be done. When you had done a different quest of the group, the count could include the other quest once.\n- Fix: tree percentages. In the native window, the quest tree rounded its percentages. It could show 78% where the Overview showed 77%, and 100% with quests still left. It now cuts the percentage down, as the Overview does.",
+    "Changelog": "Tales of Milestones:\n- Fix: \"Festival #261\" in Active Events. This row was not an event. The game uses this number to play the Starlight music in Lower Jeuno. The row is now gone, and the plugin no longer says that one event is absent from the news feed. The Starlight Celebration row stays.\nAdventurer's Ledger (Pandora Lunar):\n- Next steps. The Ledger shows the plugin's own list of next steps, as suggestions. An older export without this list uses the Ledger's rules, which now check your level.\n- Fix: restore with a permanent code. After a restore, automatic updates stayed off for a permanent share code. They now stay on.",
     "SourceRepo": "https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json"
   }
 ]
