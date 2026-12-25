@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 37 ✅
+- **Failing**: 1 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 475
 - **Duplicates Removed**: 108
 
-- **Errors**: 0
+- **Errors**: 1
 - **Warnings**: 9
 
 ## Repository Status
@@ -112,9 +112,10 @@
    - Status: success  
    - Plugins: 9  
 
-✅ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
    - Status: success  
@@ -187,6 +188,10 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (1)
+
+- https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json has been failing since 2026-12-25 04:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
