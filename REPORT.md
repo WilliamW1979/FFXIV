@@ -7,9 +7,9 @@
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 584
+- **Total Plugins Fetched**: 586
 - **Unique Plugins**: 476
-- **Duplicates Removed**: 108
+- **Duplicates Removed**: 110
 
 - **Errors**: 0
 - **Warnings**: 9
@@ -18,7 +18,7 @@
 
 ✅ **https://love.puni.sh/ment.json**  
    - Status: success  
-   - Plugins: 14  
+   - Plugins: 15  
 
 ✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
    - Status: success  
@@ -158,7 +158,7 @@
 
 ✅ **https://love.puni.sh/ment-testing.json**  
    - Status: success  
-   - Plugins: 14  
+   - Plugins: 15  
 
 ✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
    - Status: success  
