@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 35 ✅
+- **Failing**: 3 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 475
 - **Duplicates Removed**: 108
 
-- **Errors**: 0
+- **Errors**: 3
 - **Warnings**: 9
 
 ## Repository Status
@@ -92,9 +92,10 @@
    - Status: success  
    - Plugins: 6  
 
-✅ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
    - Status: success  
@@ -116,9 +117,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
    - Status: success  
@@ -160,9 +162,10 @@
    - Status: success  
    - Plugins: 14  
 
-✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
+   - Status: failed  
    - Plugins: 442  
+   - Error: HTTP 503 Backend unavailable, connection timeout  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -187,6 +190,12 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (3)
+
+- https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json has been failing since 2026-12-25 04:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json has been failing since 2026-12-25 04:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json has been failing since 2026-12-25 04:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend unavailable, connection timeout - serving cached plugins
 
 ## Warnings (9)
 
