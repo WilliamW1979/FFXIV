@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 33 ✅
-- **Failing**: 5 ❌
+- **Successful**: 38 ✅
+- **Failing**: 0 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 476
 - **Duplicates Removed**: 108
 
-- **Errors**: 5
+- **Errors**: 0
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,19 +20,17 @@
    - Status: success  
    - Plugins: 14  
 
-❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
    - Plugins: 4  
 
-❌ **https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json**  
+   - Status: success  
    - Plugins: 16  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
    - Status: success  
@@ -134,10 +132,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
+   - Status: success  
    - Plugins: 2  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/SoyaX/SoyaPlugins/main/repo.json**  
    - Status: success  
@@ -155,19 +152,17 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
+   - Status: success  
    - Plugins: 4  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://love.puni.sh/ment-testing.json**  
    - Status: success  
    - Plugins: 14  
 
-❌ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
+   - Status: success  
    - Plugins: 443  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -192,14 +187,6 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
-
-## Errors (5)
-
-- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-25 18:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json has been failing since 2026-12-25 18:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json has been failing since 2026-12-25 18:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json has been failing since 2026-12-25 18:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json has been failing since 2026-12-25 18:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
