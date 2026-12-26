@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 32 ✅
-- **Failing**: 6 ❌
+- **Successful**: 38 ✅
+- **Failing**: 0 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 477
 - **Duplicates Removed**: 110
 
-- **Errors**: 6
+- **Errors**: 0
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,10 +20,9 @@
    - Status: success  
    - Plugins: 15  
 
-❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
@@ -45,24 +44,21 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
-❌ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 6  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/LiangYuxuan/dalamud-plugin-cn-fetcher/raw/master/store/carvel/pluginmaster.json**  
    - Status: success  
    - Plugins: 7  
 
-❌ **https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json**  
-   - Status: failed  
+✅ **https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json**  
+   - Status: success  
    - Plugins: 3  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://puni.sh/api/repository/veyn**  
    - Status: success  
@@ -92,10 +88,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
+   - Status: success  
    - Plugins: 6  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
    - Status: success  
@@ -129,10 +124,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json**  
    - Status: success  
@@ -193,15 +187,6 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
-
-## Errors (6)
-
-- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json has been failing since 2026-12-26 12:30 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
