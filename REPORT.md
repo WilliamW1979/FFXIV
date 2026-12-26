@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 31 ✅
-- **Failing**: 7 ❌
+- **Successful**: 38 ✅
+- **Failing**: 0 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 477
 - **Duplicates Removed**: 110
 
-- **Errors**: 7
+- **Errors**: 0
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,10 +20,9 @@
    - Status: success  
    - Plugins: 15  
 
-❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
@@ -77,19 +76,17 @@
    - Status: success  
    - Plugins: 3  
 
-❌ **https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json**  
+   - Status: success  
    - Plugins: 5  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json**  
    - Status: success  
    - Plugins: 1  
 
-❌ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
-   - Status: failed  
+✅ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
    - Status: success  
@@ -107,10 +104,9 @@
    - Status: success  
    - Plugins: 3  
 
-❌ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
    - Status: success  
@@ -124,10 +120,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
    - Status: success  
@@ -145,10 +140,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 5  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://xiv.starry.blue/plugins/master.json**  
    - Status: success  
@@ -166,10 +160,9 @@
    - Status: success  
    - Plugins: 15  
 
-❌ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
+   - Status: success  
    - Plugins: 444  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -194,16 +187,6 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
-
-## Errors (7)
-
-- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/emyxiv/Dresser/raw/master/repo.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json has been failing since 2026-12-26 08:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
