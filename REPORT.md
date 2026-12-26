@@ -7,8 +7,8 @@
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 587
-- **Unique Plugins**: 477
+- **Total Plugins Fetched**: 588
+- **Unique Plugins**: 478
 - **Duplicates Removed**: 110
 
 - **Errors**: 0
@@ -70,7 +70,7 @@
 
 ✅ **https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json**  
    - Status: success  
-   - Plugins: 11  
+   - Plugins: 12  
 
 ✅ **https://puni.sh/api/repository/croizat**  
    - Status: success  
