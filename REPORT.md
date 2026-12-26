@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 27 ✅
-- **Failing**: 11 ❌
+- **Successful**: 38 ✅
+- **Failing**: 0 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 477
 - **Duplicates Removed**: 110
 
-- **Errors**: 11
+- **Errors**: 0
 - **Warnings**: 9
 
 ## Repository Status
@@ -24,19 +24,17 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
+   - Status: success  
    - Plugins: 4  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json**  
    - Status: success  
    - Plugins: 16  
 
-❌ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
    - Status: success  
@@ -50,10 +48,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 6  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/LiangYuxuan/dalamud-plugin-cn-fetcher/raw/master/store/carvel/pluginmaster.json**  
    - Status: success  
@@ -83,10 +80,9 @@
    - Status: success  
    - Plugins: 5  
 
-❌ **https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
    - Status: success  
@@ -96,15 +92,13 @@
    - Status: success  
    - Plugins: 6  
 
-❌ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
-   - Status: failed  
+✅ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
-❌ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
-   - Status: failed  
+✅ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
+   - Status: success  
    - Plugins: 3  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json**  
    - Status: success  
@@ -114,15 +108,13 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
+   - Status: success  
    - Plugins: 9  
-   - Error: HTTP 503 Backend.max_conn reached  
 
-❌ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
    - Status: success  
@@ -132,19 +124,17 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json**  
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
+   - Status: success  
    - Plugins: 2  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/SoyaX/SoyaPlugins/main/repo.json**  
    - Status: success  
@@ -158,10 +148,9 @@
    - Status: success  
    - Plugins: 2  
 
-❌ **https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
    - Status: success  
@@ -198,20 +187,6 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
-
-## Errors (11)
-
-- https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
-- https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json has been failing since 2026-12-26 13:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
