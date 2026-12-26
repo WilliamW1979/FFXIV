@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 33 ✅
+- **Failing**: 5 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 477
 - **Duplicates Removed**: 110
 
-- **Errors**: 0
+- **Errors**: 5
 - **Warnings**: 9
 
 ## Repository Status
@@ -96,9 +96,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
-   - Status: success  
+❌ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
+   - Status: failed  
    - Plugins: 3  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json**  
    - Status: success  
@@ -108,21 +109,24 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
+   - Status: failed  
    - Plugins: 9  
+   - Error: HTTP 503 Backend.max_conn reached  
 
-✅ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
    - Status: success  
@@ -160,9 +164,10 @@
    - Status: success  
    - Plugins: 15  
 
-✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
+   - Status: failed  
    - Plugins: 444  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -187,6 +192,14 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (5)
+
+- https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json has been failing since 2026-12-26 14:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json has been failing since 2026-12-26 14:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/xivdev/Penumbra/master/repo.json has been failing since 2026-12-26 14:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json has been failing since 2026-12-26 14:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json has been failing since 2026-12-26 14:50 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
