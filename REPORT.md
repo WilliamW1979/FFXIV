@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 32 ✅
+- **Failing**: 6 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
-- **Errors**: 0
+- **Errors**: 6
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,17 +20,19 @@
    - Status: success  
    - Plugins: 15  
 
-✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
    - Plugins: 4  
 
-✅ **https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 16  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
    - Status: success  
@@ -116,13 +118,15 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
-✅ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
    - Status: success  
@@ -132,9 +136,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
+   - Status: failed  
    - Plugins: 2  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/SoyaX/SoyaPlugins/main/repo.json**  
    - Status: success  
@@ -164,9 +169,10 @@
    - Status: success  
    - Plugins: 445  
 
-✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 🚫 **https://github.com/huntsffxiv/repo/raw/main/repo.json**  
    - Status: quarantined  
@@ -187,6 +193,15 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (6)
+
+- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/jawslouis/MakePlacePlugin/master/MakePlacePlugin.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json has been failing since 2026-12-27 22:46 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
