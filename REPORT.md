@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 33 ✅
+- **Failing**: 5 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
-- **Errors**: 0
+- **Errors**: 5
 - **Warnings**: 9
 
 ## Repository Status
@@ -84,9 +84,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
-   - Status: success  
+❌ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
    - Status: success  
@@ -96,9 +97,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
-   - Status: success  
+❌ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
+   - Status: failed  
    - Plugins: 3  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json**  
    - Status: success  
@@ -140,21 +142,24 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 5  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://xiv.starry.blue/plugins/master.json**  
    - Status: success  
    - Plugins: 2  
 
-✅ **https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
-✅ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
+   - Status: failed  
    - Plugins: 4  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://love.puni.sh/ment-testing.json**  
    - Status: success  
@@ -187,6 +192,14 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (5)
+
+- https://github.com/emyxiv/Dresser/raw/master/repo.json has been failing since 2026-12-27 08:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json has been failing since 2026-12-27 08:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json has been failing since 2026-12-27 08:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/LegendsOfTheGame/TimeMemoriaV3/main/repo.json has been failing since 2026-12-27 08:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json has been failing since 2026-12-27 08:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
