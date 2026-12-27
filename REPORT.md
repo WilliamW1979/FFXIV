@@ -36,10 +36,9 @@
    - Status: success  
    - Plugins: 1  
 
-❌ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
-   - Status: failed  
+✅ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
+   - Status: success  
    - Plugins: 1  
-   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json**  
    - Status: success  
@@ -165,9 +164,10 @@
    - Status: success  
    - Plugins: 444  
 
-✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 🚫 **https://github.com/huntsffxiv/repo/raw/main/repo.json**  
    - Status: quarantined  
@@ -191,7 +191,7 @@
 
 ## Errors (1)
 
-- https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json has been failing since 2026-12-27 01:16 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json has been failing since 2026-12-27 01:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
