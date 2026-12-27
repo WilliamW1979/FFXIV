@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 32 ✅
+- **Failing**: 6 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 110
 
-- **Errors**: 0
+- **Errors**: 6
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,9 +20,10 @@
    - Status: success  
    - Plugins: 15  
 
-✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
@@ -36,17 +37,19 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/LeonBlade/DalamudPlugins/main/repo.json**  
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
    - Status: success  
@@ -68,9 +71,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 12  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://puni.sh/api/repository/croizat**  
    - Status: success  
@@ -80,9 +84,10 @@
    - Status: success  
    - Plugins: 5  
 
-✅ **https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://github.com/emyxiv/Dresser/raw/master/repo.json**  
    - Status: success  
@@ -124,9 +129,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Project-GagSpeak/repo/main/projectgagspeak.json**  
    - Status: success  
@@ -187,6 +193,15 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (6)
+
+- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://github.com/Athavar/Athavar.FFXIV.DalaRepo/raw/master/pluginmaster.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json has been failing since 2026-12-27 00:18 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
