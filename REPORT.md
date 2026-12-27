@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 32 ✅
+- **Failing**: 6 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
-- **Errors**: 0
+- **Errors**: 6
 - **Warnings**: 9
 
 ## Repository Status
@@ -52,13 +52,15 @@
    - Status: success  
    - Plugins: 6  
 
-✅ **https://github.com/LiangYuxuan/dalamud-plugin-cn-fetcher/raw/master/store/carvel/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/LiangYuxuan/dalamud-plugin-cn-fetcher/raw/master/store/carvel/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 7  
+   - Error: HTTP 503 Backend.max_conn reached  
 
-✅ **https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json**  
-   - Status: success  
+❌ **https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json**  
+   - Status: failed  
    - Plugins: 3  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://puni.sh/api/repository/veyn**  
    - Status: success  
@@ -96,17 +98,19 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
-   - Status: success  
+❌ **https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json**  
+   - Status: failed  
    - Plugins: 3  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json**  
    - Status: success  
    - Plugins: 3  
 
-✅ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
    - Status: success  
@@ -140,9 +144,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 5  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://xiv.starry.blue/plugins/master.json**  
    - Status: success  
@@ -164,9 +169,10 @@
    - Status: success  
    - Plugins: 445  
 
-✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 🚫 **https://github.com/huntsffxiv/repo/raw/main/repo.json**  
    - Status: quarantined  
@@ -187,6 +193,15 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (6)
+
+- https://github.com/LiangYuxuan/dalamud-plugin-cn-fetcher/raw/master/store/carvel/pluginmaster.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://github.com/Haselnussbomber/MyDalamudPlugins/raw/main/repo.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://github.com/TheRedheadedWitch/FFXIVRepository/raw/main/repo.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json has been failing since 2026-12-27 20:24 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
