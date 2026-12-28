@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 35 ✅
+- **Failing**: 3 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
-- **Errors**: 0
+- **Errors**: 3
 - **Warnings**: 9
 
 ## Repository Status
@@ -32,9 +32,10 @@
    - Status: success  
    - Plugins: 16  
 
-✅ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json**  
    - Status: success  
@@ -44,9 +45,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
    - Status: success  
@@ -132,9 +134,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json**  
+   - Status: failed  
    - Plugins: 2  
+   - Error: HTTP 503 Backend.max_conn reached  
 
 ✅ **https://raw.githubusercontent.com/SoyaX/SoyaPlugins/main/repo.json**  
    - Status: success  
@@ -187,6 +190,12 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (3)
+
+- https://raw.githubusercontent.com/InitialDet/MyDalamudPlugins/main/pluginmaster.json has been failing since 2026-12-28 22:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json has been failing since 2026-12-28 22:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
+- https://raw.githubusercontent.com/dodingdaga/DalamudPlugins/main/PuppetMaster.json has been failing since 2026-12-28 22:36 UTC (0.0 of 72 hours before quarantine): HTTP 503 Backend.max_conn reached - serving cached plugins
 
 ## Warnings (9)
 
