@@ -7,8 +7,8 @@
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
-- **Total Plugins Fetched**: 588
-- **Unique Plugins**: 477
+- **Total Plugins Fetched**: 589
+- **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
 - **Errors**: 0
@@ -162,7 +162,7 @@
 
 ✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
    - Status: success  
-   - Plugins: 444  
+   - Plugins: 445  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
