@@ -2,8 +2,8 @@
 
 ## Summary
 - **Active Repositories**: 38
-- **Successful**: 38 ✅
-- **Failing**: 0 ❌
+- **Successful**: 31 ✅
+- **Failing**: 7 ❌
 - **Quarantined**: 4 🚫
 - **Restored This Run**: 0 ♻️
 
@@ -11,7 +11,7 @@
 - **Unique Plugins**: 478
 - **Duplicates Removed**: 111
 
-- **Errors**: 0
+- **Errors**: 7
 - **Warnings**: 9
 
 ## Repository Status
@@ -20,9 +20,10 @@
    - Status: success  
    - Plugins: 15  
 
-✅ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json**  
    - Status: success  
@@ -44,9 +45,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json**  
    - Status: success  
@@ -68,9 +70,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 12  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://puni.sh/api/repository/croizat**  
    - Status: success  
@@ -88,9 +91,10 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
-   - Status: success  
+❌ **https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json**  
+   - Status: failed  
    - Plugins: 6  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://github.com/GiR-Zippo/Hypnotoad-Plugin/raw/master/PluginDir/pluginmaster.json**  
    - Status: success  
@@ -104,9 +108,10 @@
    - Status: success  
    - Plugins: 3  
 
-✅ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json**  
+   - Status: failed  
    - Plugins: 1  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json**  
    - Status: success  
@@ -152,17 +157,19 @@
    - Status: success  
    - Plugins: 1  
 
-✅ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json**  
+   - Status: failed  
    - Plugins: 4  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://love.puni.sh/ment-testing.json**  
    - Status: success  
    - Plugins: 15  
 
-✅ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
-   - Status: success  
+❌ **https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json**  
+   - Status: failed  
    - Plugins: 445  
+   - Error: HTTP 429 Too Many Requests  
 
 ✅ **https://raw.githubusercontent.com/cloudesh/kupopop/main/plugin/releases/repo.json**  
    - Status: success  
@@ -187,6 +194,16 @@
    - Status: quarantined  
    - Plugins: 0  
    - Error: HTTP 404 Not Found  
+
+## Errors (7)
+
+- https://github.com/daemitus/MyDalamudPlugins/raw/master/pluginmaster.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://github.com/Bluefissure/DalamudPlugins/raw/Bluefissure/pluginmaster.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://raw.githubusercontent.com/Ottermandias/Glamourer/main/repo.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://raw.githubusercontent.com/Eauldane/ElfShelf/refs/heads/main/repo.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
+- https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json has been failing since 2026-12-30 07:38 UTC (0.0 of 72 hours before quarantine): HTTP 429 Too Many Requests - serving cached plugins
 
 ## Warnings (9)
 
